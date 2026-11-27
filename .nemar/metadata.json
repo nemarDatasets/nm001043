@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/yck7t",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s43856-026-01846-6",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17605/OSF.IO/YCK7T",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001043",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001043",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "6.26 MB (85 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Intracranial EEG (iEEG) recordings in a BIDS-formatted dataset investigating whether high-frequency visual stimulation can increase the density of ripple oscillations in the human medial temporal lobe. The data accompany the Communications Medicine article 'High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density' (Keil et al., 2026) and are derived from an OSF project deposit (doi:10.17605/OSF.IO/YCK7T). The experiment was approved by the ethics committee of the University of Potsdam and Ärztekammer Westfalen-Lippe and conducted in accordance with the 2008 Declaration of Helsinki. Data are released under CC-BY-4.0.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "ripple oscillations"
+    },
+    {
+      "term": "medial temporal lobe"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "high-frequency stimulation"
+    },
+    {
+      "term": "intracranial EEG"
+    }
+  ],
+  "source_hash": "914cc1df3ccff9dcbe7da8788c44f13ea314b2a3f09f20d477097c9020dcadc1"
+}
