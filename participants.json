@@ -1,0 +1,27 @@
+{
+  "species": {
+    "Description": "Binomial species name"
+  },
+  "sex": {
+    "Description": "Biological sex of participant",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  },
+  "age_range": {
+    "Description": "Age range in years at recording from published Table 1"
+  },
+  "implantation_type": {
+    "Description": "Intracranial electrode modality (sEEG depth and/or FO foramen ovale)"
+  },
+  "hemisphere": {
+    "Description": "Implanted hemisphere(s)"
+  },
+  "target_area": {
+    "Description": "Anatomical MTL target structure"
+  },
+  "center": {
+    "Description": "Epilepsy monitoring unit site"
+  }
+}

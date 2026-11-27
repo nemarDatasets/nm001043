@@ -1,0 +1,25 @@
+{
+  "Name": "High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "License": "CC-BY-4.0",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s43856-026-01846-6",
+    "https://doi.org/10.17605/OSF.IO/YCK7T",
+    "https://osf.io/yck7t/"
+  ],
+  "EthicsApprovals": [
+    "The experiment was conducted in accordance with the 2008 Declaration of Helsinki and was approved by the ethics committee of the University of Potsdam (Application 43/2023) and Ärztekammer Westfalen-Lippe (Application 2024-024-f-S). (europepmc:PMC13458760 (doi:10.1038/s43856-026-01846-6 explicitly citing 10.17605/OSF.IO/YCK7T))"
+  ],
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/yck7t/",
+      "DOI": "doi:10.17605/osf.io/yck7t"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

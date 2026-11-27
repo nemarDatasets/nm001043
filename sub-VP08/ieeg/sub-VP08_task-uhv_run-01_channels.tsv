@@ -1,0 +1,2 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+FO1-FO3	ECOG	uV	n/a	n/a	2400	good	n/a

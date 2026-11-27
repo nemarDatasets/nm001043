@@ -1,0 +1,16 @@
+{
+  "TaskName": "uhv",
+  "SamplingFrequency": 2400.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "bipolar",
+  "RecordingDuration": 18.625833,
+  "RecordingType": "epoched",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TaskDescription": "Ultra-high frequency (90/120/144/180 Hz) visual flicker vs checkerboard baseline recorded from human MTL sEEG / foramen ovale electrodes; concatenated [-0.15, +0.15] s detrended/demeaned LFP epochs aligned on sharp-wave ripple negative peak (Keil et al., Commun Med 2026, doi:10.1038/s43856-026-01846-6).",
+  "EpochLength": 0.300417
+}

@@ -1,0 +1,9 @@
+participant_id	species	sex	age_range	implantation_type	hemisphere	target_area	center
+sub-VP03	homo sapiens	F	20-25	sEEG	L	Hippocampus_PHG	Bethel
+sub-VP05	homo sapiens	F	20-25	FO	bilateral	Hippocampus	Berlin-Brandenburg
+sub-VP08	homo sapiens	F	30-35	FO	bilateral	Hippocampus	Berlin-Brandenburg
+sub-VP09	homo sapiens	M	40-45	sEEG+FO	L+bilateral	MTL_Hippocampus	Berlin-Brandenburg
+sub-VP10	homo sapiens	M	45-50	sEEG	bilateral	Hippocampus	Bethel
+sub-VP11	homo sapiens	F	35-40	sEEG	bilateral	Hippocampus	Bethel
+sub-VP12	homo sapiens	M	40-45	FO	R	Hippocampus	Berlin-Brandenburg
+sub-VP13	homo sapiens	F	60-65	sEEG	L	PHG	Bethel
