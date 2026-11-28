@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density",
-  "description": "Intracranial EEG (iEEG) dataset, formatted in BIDS, from a study testing whether high-frequency visual stimulation can increase ripple oscillation density in the medial temporal lobe. The recordings accompany the journal article published in Communications Medicine (Keil, 2026). The experiment was conducted in accordance with the 2008 Declaration of Helsinki and approved by the ethics committee of the University of Potsdam (Application 43/2023) and Ärztekammer Westfalen-Lippe (Application 2024-024-f-S). The data are redistributed from the original OSF deposit (10.17605/OSF.IO/YCK7T) under a CC-BY-4.0 license.",
+  "description": "Derived intracranial EEG data from eight epilepsy patients with depth (sEEG) or foramen ovale electrodes in or near the hippocampus, recorded during high-frequency visual stimulation. The dataset contains short, preprocessed bipolar-channel segments around detected sharp-wave ripples, grouped by condition. It supports investigation of how visual stimulation affects ripple oscillation density in the medial temporal lobe.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Julian Keil": {
@@ -13,13 +13,15 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
-    },
-    {
       "term": "intracranial EEG"
     },
     {
-      "term": "ripple oscillations"
+      "term": "sharp-wave ripples"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
       "term": "medial temporal lobe"
@@ -28,13 +30,9 @@
       "term": "visual stimulation"
     },
     {
-      "term": "high-frequency stimulation"
-    },
-    {
-      "term": "hippocampus"
-    },
-    {
-      "term": "memory"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0d7e3a8efd185b19809061470d5031d15f670039a1f4ea088bf7bf7a77658a9f"
+  "methods_description": "Source data were preprocessed with FieldTrip, including downsampling and bipolar referencing between neighbouring electrodes. Bipolar channels within or near the hippocampus were selected, and short segments around each detected sharp-wave ripple were retained. For this derivative, the segments were converted to BrainVision format with BIDS sidecars, without additional filtering, re-referencing or resampling.",
+  "source_hash": "c84e2f709cc5986d706d074644429462455c993382527d80ed1ea922ffa63c9e"
 }
