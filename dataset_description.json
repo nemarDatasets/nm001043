@@ -1,7 +1,7 @@
 {
   "Name": "High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Julian Keil"
   ],
@@ -12,7 +12,7 @@
     "https://osf.io/yck7t/"
   ],
   "EthicsApprovals": [
-    "The experiment was conducted in accordance with the 2008 Declaration of Helsinki and was approved by the ethics committee of the University of Potsdam (Application 43/2023) and Ärztekammer Westfalen-Lippe (Application 2024-024-f-S). (europepmc:PMC13458760 (doi:10.1038/s43856-026-01846-6 explicitly citing 10.17605/OSF.IO/YCK7T))"
+    "The experiment was conducted in accordance with the 2008 Declaration of Helsinki and was approved by the ethics committee of the University of Potsdam (Application 43/2023) and Ärztekammer Westfalen-Lippe (Application 2024-024-f-S)."
   ],
   "Version": "1.0.0",
   "SourceDatasets": [
@@ -21,5 +21,15 @@
       "DOI": "doi:10.17605/osf.io/yck7t"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Source authors' preprocessing (Keil et al., Communications Medicine 2026)",
+      "Description": "Preprocessed with the MATLAB toolbox FieldTrip, including downsampling and bipolar referencing between neighbouring electrodes; bipolar channels within or close to the hippocampus were selected; the released *_SWRs_ECoG_*.mat files hold short data segments around detected sharp-wave ripples."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
+    }
+  ]
 }

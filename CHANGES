@@ -1,2 +1,4 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: DatasetType set to derivative with GeneratedBy: the source is FieldTrip-preprocessed, bipolar, ripple-locked segments.
+  - 2026-11-28: README states that the uV scaling was inferred from amplitudes (the source gives no unit); sidecar task description corrected (42 files).
