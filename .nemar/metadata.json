@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-frequency visual stimulation can increase medial temporal lobe ripple oscillation density",
-  "description": "This derivative dataset contains short segments of preprocessed bipolar intracranial EEG recorded near the hippocampus around detected sharp-wave ripples in eight epilepsy patients. Patients had depth (sEEG) or foramen ovale electrodes and were recorded during high-frequency visual stimulation. The data support analysis of how visual stimulation affects medial temporal lobe ripple oscillation density. Segments from each condition are concatenated and stored in BrainVision format with BIDS sidecars.",
-  "methods_description": "Source data were preprocessed with the FieldTrip MATLAB toolbox, including downsampling and bipolar referencing between neighbouring electrodes. Bipolar channels within or close to the hippocampus were selected, and short segments around detected sharp-wave ripples were extracted. For this release the files were converted to BrainVision (IEEE float32) without additional filtering, re-referencing or resampling.",
+  "description": "This derived dataset contains intracranial EEG segments from eight epilepsy patients with depth (sEEG) or foramen ovale electrodes in or near the hippocampus, recorded during high-frequency visual stimulation. It provides short segments of one preprocessed bipolar channel around each detected sharp-wave ripple, stored per condition as epoched BrainVision files with BIDS sidecars. The data support investigation of how high-frequency visual stimulation affects medial temporal lobe ripple oscillation density.",
+  "methods_description": "Source data were preprocessed with the MATLAB toolbox FieldTrip, including downsampling and bipolar referencing between neighbouring electrodes. Bipolar channels within or close to the hippocampus were selected, and short segments around detected sharp-wave ripples were extracted. For this release the segments were converted to BrainVision (IEEE float32) format without additional filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,7 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "visual stimulation"
+      "term": "high-frequency visual stimulation"
     },
     {
       "term": "medial temporal lobe"
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "7a45b53c10409404c245579fa9e63c999b203c0d58c05ff04d0751f65a93434a"
+  "source_hash": "86d69e82245af470dc65fa16e09fe85a601e0ef340e3ff1cd62c7f7998a39b0b"
 }
