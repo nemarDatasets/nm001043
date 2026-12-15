@@ -1,3 +1,6 @@
+1.0.1 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
   - 2026-11-28: DatasetType set to derivative with GeneratedBy: the source is FieldTrip-preprocessed, bipolar, ripple-locked segments.
